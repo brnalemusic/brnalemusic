@@ -1,62 +1,57 @@
 <div align="center">
 
-  <br><br>
+<img src="https://capsule-render.vercel.app/api?type=soft&color=gradient&customColorList=0,2,2,5,30&height=160&section=header&text=Breno%20Alexandre&fontSize=42&fontColor=ffffff&animation=fadeIn" width="100%" alt="Breno Alexandre" />
 
-  <h1>🎬 Olá, eu sou o Breno</h1>
-  <p><b>Desenvolvedor & Criador Audiovisual | Foco em Alta Performance</b></p>
+**Desenvolvimento de software · Inteligência artificial · Produção musical**
 
-  <p>
-    <a href="https://brnalemusic.vercel.app/" target="_blank">
-      <img src="https://img.shields.io/badge/Site_Oficial-00C853?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Site Rec Corder"/>
-    </a>
-  </p>
+Rio de Janeiro, Brasil
 
-  <hr style="width: 60%; border: 1px solid #30363d; margin: 30px auto;" />
+[Conheça o Vespera](https://chatvespera.vercel.app/) · [Meus repositórios](https://github.com/brnalemusic?tab=repositories)
 
-  <h2>🚀 O Gravador de Tela Mais Leve do Windows</h2>
-  <p><i>Zero impacto na CPU. Projetado para quem precisa de performance máxima.</i></p>
+</div>
 
-  <br>
+## Sobre mim
 
-  <table align="center" style="border-collapse: collapse; border: none;">
-    <tr style="border: none;">
-      <td align="left" style="border: none; padding-right: 20px;">
-        ✅ <b>60 FPS Gravados com Fluidez</b><br>
-        ✅ <b>0% de Impacto na CPU</b><br>
-        ✅ <b>Aceleração: NVENC / AMF / QuickSync</b>
-      </td>
-      <td align="left" style="border: none; padding-left: 20px;">
-        ✅ <b>Áudio do Sistema + Microfone</b><br>
-        ✅ <b>Recuperação Automática</b><br>
-        ✅ <b>100% Gratuito e Open Source</b>
-      </td>
-    </tr>
-  </table>
+Gosto de construir ferramentas que aproximam tecnologia e criatividade. Meu trabalho explora sistemas de IA, orquestração de agentes, aplicações desktop e experiências digitais que equilibram design, simplicidade e performance.
 
-  <hr style="width: 60%; border: 1px solid #30363d; margin: 30px auto;" />
+Também produzo música. A curiosidade por áudio, interfaces e sistemas é parte do que me leva a desenvolver software.
 
-  <h2>📊 Status do Perfil</h2>
-  
-  <p align="center">
-    <img height="160" src="https://github-readme-stats-fast.vercel.app/api?username=brnalemusic&show_icons=true&theme=radical&hide_border=true&include_all_commits=true" alt="GitHub Stats"/>
-    &nbsp;
-    <img height="160" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=brnalemusic&layout=compact&theme=radical&hide_border=true" alt="Top Languages"/>
-  </p>
+## Em destaque
 
-  <br>
+### [Vespera](https://chatvespera.vercel.app/)
 
-  <h2>🛠️ Arsenal de Tecnologias</h2>
-  <p>
-    <img src="https://skillicons.dev/icons?i=react,vite,nextjs,tauri,typescript,python,html,css&theme=dark" alt="Tech Stack"/>
-  </p>
+**Meu projeto atual.** Uma plataforma de inteligência artificial com chat, agentes, integração de modelos de diferentes provedores e uma API compatível com OpenAI.
 
-  <br>
+[![Conhecer Vespera](https://img.shields.io/badge/Conhecer_Vespera-24292f?style=flat-square&logo=vercel&logoColor=white)](https://chatvespera.vercel.app/)
 
-  <p>
-    <img src="https://capsule-render.vercel.app/api?type=waving&color=00C853&height=100&section=footer" width="100%" alt="Footer wave"/>
-  </p>
-  <p>
-    <small>Criado no Rio de Janeiro • <a href="https://github.com/brnalemusic/rec-corder">Apoie o Rec Corder</a></small>
-  </p>
+### Outros projetos
 
+| Projeto | Sobre |
+| :--- | :--- |
+| [**Prism**](https://github.com/brnalemusic/Prism) · Arquivado | Assistente de IA multiplataforma com automação local, navegador, ferramentas modulares e integração de múltiplos provedores. Um capítulo importante da minha trajetória com IA. |
+| [**Yt-RivoGUI**](https://github.com/brnalemusic/Yt-RivoGUI) | Interface desktop para download de vídeo e áudio com yt-dlp, estética minimalista e controles avançados. |
+| [**Rec Corder**](https://github.com/brnalemusic/rec-corder) | Gravador de tela para Windows e Linux, com aceleração por hardware e foco em baixo consumo de recursos. |
+
+## Open source
+
+Contribuo também com projetos de terceiros, especialmente na área de ferramentas para desenvolvimento com IA.
+
+- [**Antigravity Custom Model Enabler — PR #120**](https://github.com/vahapogut/antigravity-add-model/pull/120): proposta de inclusão automática de modelos personalizados nos seletores de Orchestrator e Executor, com suporte a contas AICode.
+
+## Tecnologias
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=react,nextjs,go,python,rust&theme=dark" alt="React, Next.js, Go, Python e Rust" />
+</p>
+
+## Atividade
+
+<p align="center">
+  <img src="https://github-readme-stats-fast.vercel.app/api?username=brnalemusic&show_icons=true&theme=transparent&hide_border=true&include_all_commits=true" alt="Estatísticas do GitHub" />
+</p>
+
+---
+
+<div align="center">
+  <sub>Entre código, som e ideias. Feito no Rio de Janeiro.</sub>
 </div>
